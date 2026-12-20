@@ -1,0 +1,28 @@
+{
+  "name": "react-native-floating-overlay",
+  "version": "0.1.0",
+  "description": "Android floating overlay ball with configurable shape, color, style and press actions.",
+  "main": "index.ts",
+  "types": "index.ts",
+  "files": [
+    "index.ts",
+    "src",
+    "android",
+    "expo-module.config.json",
+    "README.md"
+  ],
+  "keywords": [
+    "react-native",
+    "expo",
+    "expo-module",
+    "android",
+    "overlay",
+    "floating",
+    "bubble"
+  ],
+  "license": "MIT",
+  "peerDependencies": {
+    "expo": "*",
+    "react-native": "*"
+  }
+}
