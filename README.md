@@ -1,4 +1,4 @@
-# react-native-floating
+# react-native-floating-overlay
 
 A floating overlay ball for Android, powered by an Expo Module. It draws over
 other apps using `SYSTEM_ALERT_WINDOW`, and you configure its look and press
@@ -7,7 +7,7 @@ action from JavaScript.
 ## Install
 
 ```bash
-npx expo install react-native-floating
+npx expo install react-native-floating-overlay
 npx expo prebuild
 ```
 
