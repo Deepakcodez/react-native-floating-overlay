@@ -20,7 +20,7 @@ user to grant "Display over other apps" in system settings.
 ## Usage
 
 ```tsx
-import Floating, { showBall, hideBall } from 'react-native-floating';
+import Floating, { showBall, hideBall } from 'react-native-floating-overlay';
 
 Floating.initialize();
 
